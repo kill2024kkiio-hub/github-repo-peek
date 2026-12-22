@@ -1,0 +1,32 @@
+{
+  "content_scripts": [
+    {
+      "css": [
+        "src/card.css"
+      ],
+      "js": [
+        "src/content.js"
+      ],
+      "matches": [
+        "https://github.com/*"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "description": "在 GitHub 页面悬停仓库链接，弹出速览卡片：简介、语言、Star、Fork、Issue、最近更新与许可证。",
+  "host_permissions": [
+    "https://api.github.com/*"
+  ],
+  "icons": {
+    "128": "icons/icon128.png",
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "GitHub 仓库速览",
+  "permissions": [
+    "storage"
+  ],
+  "short_name": "Repo Peek",
+  "version": "1.0.0"
+}
