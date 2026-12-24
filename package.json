@@ -1,0 +1,12 @@
+{
+  "name": "github-repo-peek",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub 仓库速览浏览器扩展",
+  "scripts": {
+    "test": "node test/hover-test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.0"
+  }
+}
